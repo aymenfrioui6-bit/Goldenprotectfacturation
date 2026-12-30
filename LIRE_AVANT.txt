@@ -1,0 +1,22 @@
+GOLDEN PROTECT — FACTURATION & GESTION COMMERCIALE
+Version professionnelle de démarrage (interface française).
+
+Fonctions :
+- Logo Golden Protect dans l'application et sur les PDF
+- Fiches clients : société, téléphone, email, adresse, matricule fiscal
+- Catalogue articles et prestations avec prix HT et TVA
+- Documents : facture, devis et bon de livraison
+- Calcul automatique HT, TVA et TTC en TND
+- Historique et total récapitulatif des factures
+- Sauvegarde locale SQLite
+
+CRÉER LE FICHIER EXE WINDOWS :
+1. Décompressez le ZIP sur un PC Windows.
+2. Installez Python 3.11+ depuis https://www.python.org/downloads/ (cochez Add Python to PATH).
+3. Double-cliquez sur CREER_EXE_WINDOWS.bat.
+4. À la fin, récupérez dist\GoldenProtectFacturation.exe.
+
+Les données restent dans goldenprotect.db à côté du logiciel quand on lance le script.
+Pour une utilisation officielle, ajoutez les coordonnées légales de votre entreprise
+et vérifiez les mentions requises localement. Cette version n'est pas un logiciel
+certifié fiscalement et ne gère pas encore la signature électronique.
